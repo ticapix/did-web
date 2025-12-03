@@ -10,14 +10,13 @@
             "type": "JsonWebKey2020",
             "controller": "did:web:raw.githubusercontent.com:ticapix:did-web:refs:heads:main",
             "publicKeyJwk": {
-                              "alg": "RS256",
-                              "e": "AQAB",
-                              "kty": "RSA",
-                              "n": "s9GjczbilyaXoLNoF49suhmqaRBiYACIbSTdTRIkovuehGeRSWa11Xmk1EwBAPzTvIBvTRSPm2Twkbs5MzWYBwstQH_O21SwaiA94KijUBFYbdborEN1MAxkEWOVdX7BMEZPKUaQDsxlaL7yMEHwIIFYtBsaGCstMnYqL2zY6LhroWba-39re7OFg6ZZzWeISBv6ht4eKqTesp_LYmutFMLfIBfOMBescmWuSbH3vsYmiShBgNJ9mcSjzFb9YlrXHplgLE-MZG976aASyhnn-_UCb8ru37EhsUDTySVBG8BRmM73MZMQAAAZ-3HHnlzUN_2z4xcHI2JpczuQadLIVw",
-                              "kid": "WY5vUGOb5hHXcPODaWB1/SVQx1upLklGysiK6qL54PM="
-                              "x5u": "https://raw.githubusercontent.com/ticapix/did-web/refs/heads/main/cert.pem"
-                            }
-
+                "alg": "RS256",
+                "e": "AQAB",
+                "kty": "RSA",
+                "n": "s9GjczbilyaXoLNoF49suhmqaRBiYACIbSTdTRIkovuehGeRSWa11Xmk1EwBAPzTvIBvTRSPm2Twkbs5MzWYBwstQH_O21SwaiA94KijUBFYbdborEN1MAxkEWOVdX7BMEZPKUaQDsxlaL7yMEHwIIFYtBsaGCstMnYqL2zY6LhroWba-39re7OFg6ZZzWeISBv6ht4eKqTesp_LYmutFMLfIBfOMBescmWuSbH3vsYmiShBgNJ9mcSjzFb9YlrXHplgLE-MZG976aASyhnn-_UCb8ru37EhsUDTySVBG8BRmM73MZMQAAAZ-3HHnlzUN_2z4xcHI2JpczuQadLIVw",
+                "kid": "WY5vUGOb5hHXcPODaWB1/SVQx1upLklGysiK6qL54PM=",
+                "x5u": "https://raw.githubusercontent.com/ticapix/did-web/refs/heads/main/cert.pem"
+            }
         }
     ],
     "assertionMethod": [
